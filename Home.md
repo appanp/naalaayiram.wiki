@@ -1,0 +1,20 @@
+## Notes from the Thiruvaimozhi Saaram Videos
+
+Taken from the following videos on Youtube or audio lectures, mainly given by Velukkudi Krishnan:
+
+1. [Youtube playlist Thiruvaimozhi Saaram](https://www.youtube.com/playlist?list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH)
+1. [VK Swamy's Melbourne Lecture - 2012](http://www.srivaishnavam.org.au/recordings)
+
+### Older Saaram Video Notes
+
+1. Classification of the 1103 verses into 4 thiruvaimozhis and Paththus
+1. Categorization of the verses into the 5 art has of life - [Arththa Panchakam](https://ramanujadasan.wordpress.com/2011/04/23/the-5-truths-every-sri-vaishnava-should-know-artha-panchakam/)
+1. First verse Uyarvara uyarnalam has the essence of many things, TODO: elaborate on this.
+1. Thiruvaimozhi is essence of Saama veda and [ChAndogya Upanishad](https://en.wikipedia.org/wiki/Chandogya_Upanishad)
+1. Why Kancheepuram's NammaLvar does not really have a GyAna Mudhirai? Any pictures of this?
+1. [5 different vyAkyAnams (commentaries)](http://divyaprabandham.koyil.org/index.php/thiruvaimozhi/)
+
+### Kurugoor Nambi's Explanation of 10th Part of 4th Thiruvaimozhi
+
+TODO: Add links and other resources.
+
