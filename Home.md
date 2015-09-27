@@ -1,6 +1,6 @@
 ## Thiruvaimozhi Saaram
 
-Notes on [Thiruvaimozhi](http://divyaprabandham.koyil.org/index.php/thiruvaimozhi/) Saaram taken from the going through the references listed in the end.
+Notes on [Thiruvaimozhi](http://divyaprabandham.koyil.org/index.php/thiruvaimozhi/) Saaram taken from different references listed in the end.
 
 ### Definitions/Terms
 
@@ -9,7 +9,7 @@ Notes on [Thiruvaimozhi](http://divyaprabandham.koyil.org/index.php/thiruvaimozh
 
 ### Older Saaram Video Notes
 
-Notes from the 1st 5 references listed in References in the end:
+Notes from the 1st 5 references listed in References in the end, available as [Youtube playlist Thiruvaimozhi Saaram](https://www.youtube.com/playlist?list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH):
 
 1. Classification of the 1102 verses into thiruvaimozhis and Paththus  
    Aiyerandu Paththu (100 pAsurams) Pathukkal  
@@ -54,7 +54,8 @@ TODO: Add links and other resources.
 1. [Thiruvaimozhi Saaram, Nov 2012](https://www.youtube.com/watch?v=G8iFN-Fy8cE&list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH&index=3)
 1. [VK Swamy's Melbourne Lecture - 2012, Part 1](https://dl.dropbox.com/s/bfibzldv1bigp9l/ThiruvaimozhiSaram2.mp3)
 1. [VK Swamy's Melbourne Lecture - 2012, Part 2](https://dl.dropbox.com/s/y9giu9lwxf212n6/ThiruvaimozhiSaram3.mp3)
-1. [Youtube playlist Thiruvaimozhi Saaram](https://www.youtube.com/playlist?list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH)
+1. [VK Swamy's Thiruvaimozhi Saaram, Dec 2014, Part 1, 50 mins](https://www.youtube.com/watch?v=qep-CRT3aWI&list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH)
+1. [VK Swamy's Thiruvaimozhi Saaram, Dec 2014, Part 2, 35 mins](https://www.youtube.com/watch?v=Vlu8T7N3YZM&list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH)
 1. [Sri Bhagavad Vishayam - 6000 padi and 24000 padi vyakyanam - Volume 1](http://www.dli.ernet.in/cgi-bin/DBscripts/allmetainfo.cgi?barcode=2040100049815)  
   Digital Library of India
 1. [Sri Bhagavad Vishayam - 6000 padi and 24000 padi vyakyanam - Volume 2](http://www.dli.ernet.in/cgi-bin/DBscripts/allmetainfo.cgi?barcode=1990040041970)  
