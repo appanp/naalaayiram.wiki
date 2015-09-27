@@ -2,12 +2,18 @@
 
 Notes on [Thiruvaimozhi](http://divyaprabandham.koyil.org/index.php/thiruvaimozhi/) Saaram taken from different references listed in the end.
 
+TOC does not work on GFM pages but should work in gh-pages
+```
+* auto-gen TOC:
+{:toc}
+```
+
 ### Definitions/Terms
 
 1. **Bhagavath vishayam** generally means any subject matter relating to srIman nArAyaNan. But, in our sath sampradhAyam, bhagavath vishayam specifically means thiruvAimozhi and its meanings.
 1. TODO: Add others
 
-### Older Saaram Video Notes
+### Notes on Essence of Thiruvaimozhi
 
 Notes from the 1st 5 references listed in References in the end, available as [Youtube playlist Thiruvaimozhi Saaram](https://www.youtube.com/playlist?list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH):
 
