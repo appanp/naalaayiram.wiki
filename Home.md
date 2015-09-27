@@ -37,13 +37,13 @@ Notes from the 1st 5 references listed in References in the end, available as [Y
     * PanirAyirappadi: 12000 padis - VAthikesari Azhagimanavalla Jeeyar
 1. Perivachhan Pillai: Vyagyana Chakravarthy
 1. Koyil Thiruvaimozhi: Subset of 100+ pAsurams which can be [recited in an hour](https://www.youtube.com/watch?v=dQXPjuwbC3Q)
-1. Qualities described in each Paththus are:
+1. Qualities described in each of the paththus are:
     * Parathvam: Menmai
     * KAranathvam: Jagathukke kAranam
     * Vyapakarthvam: all pervading, omnipresent
     * Niyanthruthvam: all commanding, Anaiseluthuthal: niyamanam
     * KArunikarthvam: karunaiye uruvAnavan, yeLimai
-    * Saranyarthvam: SaranAgathi
+    * Saranyathvam: SaranAgathi
     * Saththathvam: Ketathai kodukkum Shakthi
     * SatyakAmathvam: VEndiya vurrupangal
     * Apathsagathvam: 
