@@ -28,3 +28,4 @@ TODO: Add links and other resources.
   Digital Library of India
 1. [Sri Bhagavad Vishayam - 6000 padi and 24000 padi vyakyanam - Volume 2](http://www.dli.ernet.in/cgi-bin/DBscripts/allmetainfo.cgi?barcode=1990040041970)  
   Digital Library of India
+1. [The Tamil Veda: Pillan's Interpretation of the Tiruvaymoli](http://www.abebooks.com/Tamil-Veda-Pillans-Interpretation-Tiruvaymoli-John/9010016313/bd)
