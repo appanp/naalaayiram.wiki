@@ -1,9 +1,11 @@
-## Notes from the Thiruvaimozhi Saaram Videos
+## Thiruvaimozhi Saaram
 
-Taken from the following videos on Youtube or audio lectures, mainly given by Velukkudi Krishnan:
+Notes on [Thiruvaimozhi](http://divyaprabandham.koyil.org/index.php/thiruvaimozhi/) Saaram taken from the going through the references listed in the end.
 
-1. [Youtube playlist Thiruvaimozhi Saaram](https://www.youtube.com/playlist?list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH)
-1. [VK Swamy's Melbourne Lecture - 2012](http://www.srivaishnavam.org.au/recordings)
+### Definitions/Terms
+
+1. **Bhagavath vishayam** generally means any subject matter relating to srIman nArAyaNan. But, in our sath sampradhAyam, bhagavath vishayam specifically means thiruvAimozhi and its meanings.
+1. TODO: Add others
 
 ### Older Saaram Video Notes
 
@@ -20,6 +22,8 @@ TODO: Add links and other resources.
 
 ### References
 
+1. [Youtube playlist Thiruvaimozhi Saaram](https://www.youtube.com/playlist?list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH)
+1. [VK Swamy's Melbourne Lecture - 2012](http://www.srivaishnavam.org.au/recordings)
 1. [Sri Bhagavad Vishayam - 6000 padi and 24000 padi vyakyanam - Volume 1](http://www.dli.ernet.in/cgi-bin/DBscripts/allmetainfo.cgi?barcode=2040100049815)  
   Digital Library of India
 1. [Sri Bhagavad Vishayam - 6000 padi and 24000 padi vyakyanam - Volume 2](http://www.dli.ernet.in/cgi-bin/DBscripts/allmetainfo.cgi?barcode=1990040041970)  
