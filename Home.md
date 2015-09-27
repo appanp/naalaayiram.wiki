@@ -7,10 +7,10 @@ Taken from the following videos on Youtube or audio lectures, mainly given by Ve
 
 ### Older Saaram Video Notes
 
-1. Classification of the 1103 verses into 4 thiruvaimozhis and Paththus
+1. Classification of the 1102 verses into thiruvaimozhis and Paththus
 1. Categorization of the verses into the 5 art has of life - [Arththa Panchakam](https://ramanujadasan.wordpress.com/2011/04/23/the-5-truths-every-sri-vaishnava-should-know-artha-panchakam/)
 1. First verse [Uyarvara uyarnalam](http://divyaprabandham.koyil.org/index.php/2015/03/thiruvaimozhi-1-1-1-uyarvara-uyarnalam/) has the essence of many things, TODO: elaborate on this.
-1. Thiruvaimozhi is essence of Saama veda and [ChAndogya Upanishad](https://en.wikipedia.org/wiki/Chandogya_Upanishad)
+1. Thiruvaimozhi is essence of [Saama veda](http://www.ibiblio.org/sadagopan/sundarasimham/ebooks/NammThiruvai.pdf) and [ChAndogya Upanishad](https://en.wikipedia.org/wiki/Chandogya_Upanishad)
 1. Why Kancheepuram's NammaLvar does not really have a GyAna Mudhirai? Any pictures of this?
 1. [5 different vyAkyAnams (commentaries)](http://divyaprabandham.koyil.org/index.php/thiruvaimozhi/)
 
