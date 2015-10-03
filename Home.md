@@ -61,7 +61,7 @@ TODO: Add links and other resources.
   Audio file is available [here](http://acharya.org/mm/audio/u/VK/ThiruvaymozhiSaram-VK.mp3)
 1. [VK Swamy's Melbourne Lecture - 2012, Part 1](https://dl.dropbox.com/s/bfibzldv1bigp9l/ThiruvaimozhiSaram2.mp3)
 1. [VK Swamy's Melbourne Lecture - 2012, Part 2](https://dl.dropbox.com/s/y9giu9lwxf212n6/ThiruvaimozhiSaram3.mp3)
-1. VK Swamy's Melbourne Lecture - 2012, **Part 2 is missing**.
+1. VK Swamy's Melbourne Lecture - 2012, **Part 3 is missing**.
 1. [VK Swamy's Thiruvaimozhi Saaram, Dec 2014, Part 1, 50 mins](https://www.youtube.com/watch?v=qep-CRT3aWI&list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH)
 1. [VK Swamy's Thiruvaimozhi Saaram, Dec 2014, Part 2, 35 mins](https://www.youtube.com/watch?v=Vlu8T7N3YZM&list=PLP3--VCYwbcClAw41z79dVtNvkUVHw1cH)
 1. [MAV Swamy's Thiruvaimozhi Nutrandhadhi](http://acharya.org/mm/audio/u/ArulichcheyalArangam-2011/27-TVMN-MAV.html), Audio discourse, 1h 12m
